@@ -9,13 +9,14 @@ It's a Jekyll site hosted on GitHub Pages. Every push to `main` rebuilds and dep
 | Path | What it is |
 | --- | --- |
 | `index.html` | Home page: studio and game copy |
-| `_posts/` | Devlog posts |
-| `devlog/` | Devlog index page |
+| `_posts/` | Blog posts |
+| `blog/` | Blog index page |
+| `about/` | About page |
 | `_layouts/`, `_includes/` | Page templates and shared partials |
 | `assets/site.css` | Styles; colors and fonts are at the top |
 | `_config.yml` | Site settings |
 
-## Writing a devlog post
+## Writing a blog post
 
 Add a file to `_posts/` named `YYYY-MM-DD-short-title.md`:
 
@@ -29,7 +30,7 @@ Write in Markdown. Images go in assets/:
 ![Alt text](/assets/my-screenshot.png)
 ```
 
-The newest three posts appear on the home page, and the full list is at `/devlog/`. An RSS feed is generated at `/feed.xml`.
+The newest three posts appear on the home page, and the full list is at `/blog/`. Old `/devlog/` links redirect via `redirect_from` in the page front matter. An RSS feed is generated at `/feed.xml`.
 
 ## Email signup
 
@@ -38,7 +39,7 @@ The signup form is an [EmailOctopus](https://emailoctopus.com) inline form. Its 
 ## Running locally
 
 ```sh
-gem install bundler jekyll jekyll-feed
+gem install bundler jekyll jekyll-feed jekyll-redirect-from
 jekyll serve
 ```
 

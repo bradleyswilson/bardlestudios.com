@@ -139,6 +139,7 @@ h3 { font-size: 1.1rem; }
 .post { padding-block: clamp(2rem, 5vw, 3rem) clamp(4rem, 10vw, 6rem); max-width: 46rem; }
 .post .back { margin: 0 0 1rem; }
 .post .date { color: var(--ink-soft); margin: .8rem 0 2.2rem; }
+.about h1 { margin-bottom: 2rem; }
 .post-signup { max-width: var(--measure); margin-top: 3.5rem; padding: 1.75rem; background: var(--paper-2); border-left: 4px solid var(--south); }
 .post-signup h2 { font-size: 1.2rem; }
 
